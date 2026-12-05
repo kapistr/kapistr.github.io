@@ -1,0 +1,19 @@
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: omgili
+User-agent: Timpibot
+User-agent: ImagesiftBot
+Disallow: /
+
+User-agent: *
+Allow: /
+Sitemap: https://kapistr.github.io/sitemap.xml
