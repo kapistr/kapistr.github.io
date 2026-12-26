@@ -1,0 +1,80 @@
+# Kapador
+
+> Türkiye'deki online mağazalarda satılan 5.334 ürünün fiyatını her gün kendisi okuyan, fiyat geçmişini gösteren ve mağazanın "indirim" dediği fiyatı kendi 30 günlük kaydıyla karşılaştıran bağımsız site. Üyelik, çerez ve reklam yoktur.
+
+Mağazalar: Boyner, Game Garaj, Gaming.Gen.TR, Gratis, Karaca, MediaMarkt, Rossmann, Sinerji, Trendyol, Vatan Bilgisayar, n11, İtopya. Fiyatlar kargo dâhil ve TL'dir; her sayfada son okuma saati yazar. Bu dosya 26.12.2026 tarihinde üretildi.
+
+## Ana sayfalar
+
+- [Bugün fiyatı düşenler](https://kapador.com.tr/bugun-dusenler): son 24 saatte fiyatı düşen ürünler
+- [Doğrulanmış fırsatlar](https://kapador.com.tr/firsatlar): fiyat geçmişiyle doğrulanıp paylaşılan indirimler
+- [Nasıl doğruluyoruz?](https://kapador.com.tr/nasil-dogruluyoruz): yöntem ve kurallar
+- [Kendin Topla](https://kapador.com.tr/topla): oyun, ofis, yapay zekâ ve video için uyumlu bilgisayar toplama
+- [Ürün karşılaştırma](https://kapador.com.tr/karsilastir): aynı kategoriden 2-4 ürünün teknik özellikleri ve son 30 günün fiyatları yan yana
+- [Yılbaşı hediyesi](https://kapador.com.tr/yilbasi-hediye): hediyelik ürünlerden fiyatı kendi kaydımıza göre şu an iyi seviyede olanlar
+- [Sevgililer Günü hediyesi](https://kapador.com.tr/sevgililer-gunu-hediye): hediyelik ürünlerden fiyatı kendi kaydımıza göre şu an iyi seviyede olanlar
+- [Anneler Günü hediyesi](https://kapador.com.tr/anneler-gunu-hediye): hediyelik ürünlerden fiyatı kendi kaydımıza göre şu an iyi seviyede olanlar
+- [11.11 ve Efsane Cuma](https://kapador.com.tr/kasim-indirimleri): Kasım kampanyaları için bütün ürünlerden fiyatı kendi kaydımıza göre şu an iyi seviyede olanlar
+- [Sık sorulan sorular](https://kapador.com.tr/sss): fiyatları nereden aldığımız, indirimi nasıl hesapladığımız, gelir modelimiz
+- [Rehberler ve aylık fiyat raporları](https://kapador.com.tr/rehber)
+
+- [Fiyat soruları](https://kapador.com.tr/soru): her kategoride "en ucuz hangisi?" sorusunun bugünkü cevabı
+
+## Hazır bilgisayar, laptop ve bütçeye göre toplama
+
+- [Masaüstü bilgisayar fiyatları](https://kapador.com.tr/kategori/elektronik/masaustu-bilgisayar): ekran kartına göre en ucuz hazır sistem, içindeki işlemci, RAM ve SSD ile
+- [En ucuz masaüstü bilgisayar hangisi?](https://kapador.com.tr/soru/en-ucuz-masaustu-bilgisayar): bugünkü cevap ve en ucuz 10 ürün
+- [Dizüstü bilgisayar fiyatları](https://kapador.com.tr/kategori/elektronik/dizustu-bilgisayar): ekran kartına göre en ucuz laptop, içindeki işlemci, RAM ve SSD ile
+- [En ucuz dizüstü bilgisayar hangisi?](https://kapador.com.tr/soru/en-ucuz-dizustu-bilgisayar): bugünkü cevap ve en ucuz 10 ürün
+- [40 bin TL'ye oyun bilgisayarı toplama](https://kapador.com.tr/pc-toplama/40-bin-tl-oyun-bilgisayari): uyumlu parça listesi, son okunan fiyatlar, hangi oyunları rahat oynattığı
+- [50 bin TL'ye oyun bilgisayarı toplama](https://kapador.com.tr/pc-toplama/50-bin-tl-oyun-bilgisayari): uyumlu parça listesi, son okunan fiyatlar, hangi oyunları rahat oynattığı
+- [60 bin TL'ye oyun bilgisayarı toplama](https://kapador.com.tr/pc-toplama/60-bin-tl-oyun-bilgisayari): uyumlu parça listesi, son okunan fiyatlar, hangi oyunları rahat oynattığı
+- [75 bin TL'ye oyun bilgisayarı toplama](https://kapador.com.tr/pc-toplama/75-bin-tl-oyun-bilgisayari): uyumlu parça listesi, son okunan fiyatlar, hangi oyunları rahat oynattığı
+- [100 bin TL'ye oyun bilgisayarı toplama](https://kapador.com.tr/pc-toplama/100-bin-tl-oyun-bilgisayari): uyumlu parça listesi, son okunan fiyatlar, hangi oyunları rahat oynattığı
+
+## Model fiyatları
+
+- [B850 anakart fiyatları](https://kapador.com.tr/model/b850-anakart): 35 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RTX 5060 fiyatları](https://kapador.com.tr/model/rtx-5060): 31 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RTX 5060 Ti fiyatları](https://kapador.com.tr/model/rtx-5060-ti): 30 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RTX 5060 laptop fiyatları](https://kapador.com.tr/model/rtx-5060-laptop): 29 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [X870E anakart fiyatları](https://kapador.com.tr/model/x870e-anakart): 23 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [Kingston Fury Beast DDR5 fiyatları](https://kapador.com.tr/model/kingston-fury-beast-ddr5): 20 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RTX 5060 Ti hazır sistem fiyatları](https://kapador.com.tr/model/rtx-5060-ti-hazir-sistem): 20 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RTX 5090 fiyatları](https://kapador.com.tr/model/rtx-5090): 17 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [Lenovo LOQ fiyatları](https://kapador.com.tr/model/lenovo-loq): 16 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RTX 5060 hazır sistem fiyatları](https://kapador.com.tr/model/rtx-5060-hazir-sistem): 16 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [X870 anakart fiyatları](https://kapador.com.tr/model/x870-anakart): 14 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [H610 anakart fiyatları](https://kapador.com.tr/model/h610-anakart): 13 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [Z890 anakart fiyatları](https://kapador.com.tr/model/z890-anakart): 13 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [B550 anakart fiyatları](https://kapador.com.tr/model/b550-anakart): 12 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [Lenovo IdeaPad Slim 3 fiyatları](https://kapador.com.tr/model/lenovo-ideapad-slim-3): 11 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RTX 5050 laptop fiyatları](https://kapador.com.tr/model/rtx-5050-laptop): 11 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RTX 5070 fiyatları](https://kapador.com.tr/model/rtx-5070): 11 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RTX 5080 fiyatları](https://kapador.com.tr/model/rtx-5080): 11 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [A520 anakart fiyatları](https://kapador.com.tr/model/a520-anakart): 10 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [Galaxy Tab S10 Lite fiyatları](https://kapador.com.tr/model/galaxy-tab-s10-lite): 10 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [KLEVV Cras V DDR5 fiyatları](https://kapador.com.tr/model/klevv-cras-v-ddr5): 10 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RTX 5070 Ti laptop fiyatları](https://kapador.com.tr/model/rtx-5070-ti-laptop): 10 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [B760 anakart fiyatları](https://kapador.com.tr/model/b760-anakart): 9 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RTX 3050 laptop fiyatları](https://kapador.com.tr/model/rtx-3050-laptop): 9 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RTX 5070 laptop fiyatları](https://kapador.com.tr/model/rtx-5070-laptop): 9 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RX 9070 XT fiyatları](https://kapador.com.tr/model/rx-9070-xt): 9 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [G.Skill Trident Z5 DDR5 fiyatları](https://kapador.com.tr/model/g-skill-trident-z5-ddr5): 8 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [Galaxy Tab A11 fiyatları](https://kapador.com.tr/model/galaxy-tab-a11): 8 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [Galaxy Tab S10 FE fiyatları](https://kapador.com.tr/model/galaxy-tab-s10-fe): 8 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [MacBook Neo fiyatları](https://kapador.com.tr/model/macbook-neo): 8 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [MonsGeek FUN60 fiyatları](https://kapador.com.tr/model/monsgeek-fun60): 8 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [iPad Air M4 fiyatları](https://kapador.com.tr/model/ipad-air-m4): 8 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [iPhone 18 Pro Max fiyatları](https://kapador.com.tr/model/iphone-18-pro-max): 8 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [A620 anakart fiyatları](https://kapador.com.tr/model/a620-anakart): 7 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [ASUS Vivobook 15 fiyatları](https://kapador.com.tr/model/asus-vivobook-15): 7 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [De'Longhi Magnifica fiyatları](https://kapador.com.tr/model/de-longhi-magnifica): 7 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RTX 5050 fiyatları](https://kapador.com.tr/model/rtx-5050): 7 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RTX 5070 Ti fiyatları](https://kapador.com.tr/model/rtx-5070-ti): 7 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [RX 9060 XT fiyatları](https://kapador.com.tr/model/rx-9060-xt): 7 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+- [B650 anakart fiyatları](https://kapador.com.tr/model/b650-anakart): 6 çeşit, en ucuz mağaza ve 30 günlük en düşük fiyat
+
+## Kullanım
+
+Fiyatlar bilgi içindir; satın almadan önce mağazadaki son fiyat kontrol edilmelidir. Alıntılarken kaynak olarak sayfa adresini ve tarihi verin.
